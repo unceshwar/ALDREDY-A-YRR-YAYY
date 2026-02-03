@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy 1 Year ❤️</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  color:#fff;
+  text-align:center;
+}
+
+.card{
+  background:rgba(0,0,0,0.25);
+  padding:30px;
+  border-radius:20px;
+  max-width:600px;
+}
+
+h1{
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+p{
+  font-size:18px;
+  line-height:1.5;
+  margin-bottom:15px;
+}
+
+.heart{
+  font-size:50px;
+  animation:beat 1s infinite;
+  margin:15px 0;
+}
+
+@keyframes beat{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.3);}
+  100%{transform:scale(1);}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<div class="heart">💖</div>
+
+<h1>HAPPPYYYY 1 YEAR ANNIVERSARYYY BABY GIRLL OMG I LOVE YOU SOO XOXO</h1>
+
+<p>HIEEE POOOKIEEE<br><br>
+I cantt believeee its aldredy been a yearrr since you became a partt of my lifeee, and let me tell you, since then, life has just been great, i know im telling you how life is always repatative but with youuu its a wholee lott before. I actually care bout my appeal and myself, and you changed me, not in a bad way, but made me a much better person.</p>
+
+<p>I love you. Like a LOTTTTTT. I care bout you wayyy more than I can properly explain, and I always willlll. You make me smillee and blusshhhh and you are my first TRUE LOVE.</p>
+
+<p>i love you for understanding me, choosing me although im.. just the angad, you knoww.</p>
+
+<p>I'm reallyyyy gladd that i have you all to myselfff</p>
+
+<p>Always yours Princess.</p>
+
+</div>
+</body>
+</html>
